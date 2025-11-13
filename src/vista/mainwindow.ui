@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>600</width>
+    <height>400</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>LibraTech - Gestión de Biblioteca</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout">
+
+    <!-- Título -->
+    <item row="0" column="0" colspan="3">
+     <widget class="QLabel" name="labelTitulo">
+      <property name="text">
+       <string>Gestión de Biblioteca</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+
+    <!-- Campos de entrada -->
+    <item row="1" column="0">
+     <widget class="QLabel" name="label_1">
+      <property name="text">
+       <string>Título:</string>
+      </property>
+     </widget>
+    </item>
+
+    <item row="1" column="1">
+     <widget class="QLineEdit" name="inputTitulo"/>
+    </item>
+
+    <item row="2" column="0">
+     <widget class="QLabel" name="label_2">
+      <property name="text">
+       <string>Autor:</string>
+      </property>
+     </widget>
+    </item>
+
+    <item row="2" column="1">
+     <widget class="QLineEdit" name="inputAutor"/>
+    </item>
+
+    <item row="3" column="0">
+     <widget class="QLabel" name="label_3">
+      <property name="text">
+       <string>Tipo:</string>
+      </property>
+     </widget>
+    </item>
+
+    <item row="3" column="1">
+     <widget class="QComboBox" name="comboTipo">
+      <item>
+       <property name="text">
+        <string>Digital</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Fisico</string>
+       </property>
+      </item>
+     </widget>
+    </item>
+
+    <!-- Botones -->
+    <item row="4" column="0">
+     <widget class="QPushButton" name="btnAgregarLibro">
+      <property name="text">
+       <string>Agregar libro</string>
+      </property>
+     </widget>
+    </item>
+
+    <item row="4" column="1">
+     <widget class="QPushButton" name="btnPrestarLibro">
+      <property name="text">
+       <string>Prestar libro</string>
+      </property>
+     </widget>
+    </item>
+
+    <item row="4" column="2">
+     <widget class="QPushButton" name="btnDevolverLibro">
+      <property name="text">
+       <string>Devolver libro</string>
+      </property>
+     </widget>
+    </item>
+
+    <!-- Lista de libros -->
+    <item row="5" column="0" colspan="3">
+     <widget class="QListWidget" name="listLibros"/>
+    </item>
+
+   </layout>
+  </widget>
+ </widget>
+
+ <resources/>
+ <connections/>
+</ui>

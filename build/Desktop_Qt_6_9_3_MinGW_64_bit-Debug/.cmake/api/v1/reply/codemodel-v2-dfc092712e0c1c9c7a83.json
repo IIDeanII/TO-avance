@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "LibraTech",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "LibraTech::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LibraTech-Debug-62951be6683f20556adb.json",
+					"name" : "LibraTech",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LibraTech_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LibraTech_autogen-Debug-c70ceedac90dd5aaaeb3.json",
+					"name" : "LibraTech_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LibraTech_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LibraTech_autogen_timestamp_deps-Debug-560ebad7c2ae83f46ea8.json",
+					"name" : "LibraTech_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/ProyectosQt/LibraTech/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug",
+		"source" : "D:/ProyectosQt/LibraTech"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

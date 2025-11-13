@@ -1,0 +1,5 @@
+D:/ProyectosQt/LibraTech/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/LibraTech.dir
+D:/ProyectosQt/LibraTech/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+D:/ProyectosQt/LibraTech/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/ProyectosQt/LibraTech/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/LibraTech_autogen_timestamp_deps.dir
+D:/ProyectosQt/LibraTech/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/LibraTech_autogen.dir
